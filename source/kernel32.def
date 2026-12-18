@@ -1,0 +1,23 @@
+LIBRARY kernel32.dll
+EXPORTS
+  GetModuleFileNameA
+  GetFileAttributesA
+  CreateDirectoryA
+  MoveFileExA
+  CreateThread
+  Sleep
+  GetTickCount
+  GetLocalTime
+  DisableThreadLibraryCalls
+  CloseHandle
+  CreateFileA
+  ReadFile
+  WriteFile
+  SetFilePointer
+  GetProcessHeap
+  HeapAlloc
+  HeapReAlloc
+  HeapFree
+  GetEnvironmentVariableA
+  LoadLibraryA
+  GetProcAddress
